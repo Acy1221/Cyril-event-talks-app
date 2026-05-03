@@ -1,0 +1,86 @@
+[
+  {
+    "type": "talk",
+    "title": "Scaling AI for the Next Generation",
+    "speakers": ["Sarah Chen"],
+    "categories": ["AI", "Infrastructure"],
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "description": "An in-depth look at how to scale modern LLM workloads across multi-region clusters while maintaining low latency."
+  },
+  {
+    "type": "transition",
+    "title": "Transition",
+    "startTime": "11:00 AM",
+    "endTime": "11:10 AM"
+  },
+  {
+    "type": "talk",
+    "title": "The Future of Web Performance",
+    "speakers": ["Marcus Aurelius", "Linda Smith"],
+    "categories": ["WebDev", "Performance"],
+    "startTime": "11:10 AM",
+    "endTime": "12:10 PM",
+    "description": "Exploring new browser APIs and server-side rendering strategies that aim to deliver sub-millisecond page loads."
+  },
+  {
+    "type": "transition",
+    "title": "Transition",
+    "startTime": "12:10 PM",
+    "endTime": "12:20 PM"
+  },
+  {
+    "type": "talk",
+    "title": "Cloud-Native Security Best Practices",
+    "speakers": ["Dr. Elena Rossi"],
+    "categories": ["Cloud", "Security"],
+    "startTime": "12:20 PM",
+    "endTime": "1:20 PM",
+    "description": "Implementing zero-trust architecture in distributed systems and securing your CI/CD pipeline from day one."
+  },
+  {
+    "type": "break",
+    "title": "Lunch Break",
+    "startTime": "1:20 PM",
+    "endTime": "2:20 PM"
+  },
+  {
+    "type": "talk",
+    "title": "GraphQL at Scale: Lessons Learned",
+    "speakers": ["James Wilson"],
+    "categories": ["API", "WebDev"],
+    "startTime": "2:20 PM",
+    "endTime": "3:20 PM",
+    "description": "A case study on migrating from REST to GraphQL in a high-traffic e-commerce environment."
+  },
+  {
+    "type": "transition",
+    "title": "Transition",
+    "startTime": "3:20 PM",
+    "endTime": "3:30 PM"
+  },
+  {
+    "type": "talk",
+    "title": "Introduction to Rust for Web Developers",
+    "speakers": ["Kenji Tanaka"],
+    "categories": ["WebDev", "Rust"],
+    "startTime": "3:30 PM",
+    "endTime": "4:30 PM",
+    "description": "Why Rust is becoming the language of choice for the web backend and how to get started with WebAssembly."
+  },
+  {
+    "type": "transition",
+    "title": "Transition",
+    "startTime": "4:30 PM",
+    "endTime": "4:40 PM"
+  },
+  {
+    "type": "talk",
+    "title": "Building Resilient Distributed Systems",
+    "speakers": ["Sofia Martinez", "David Cho"],
+    "categories": ["Infrastructure", "Cloud"],
+    "startTime": "4:40 PM",
+    "endTime": "5:40 PM",
+    "description": "Techniques for handling partial failures, implementing retries with exponential backoff, and circuit breakers."
+  }
+]
